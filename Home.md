@@ -1,9 +1,9 @@
-* 简介
-* 如何安装LTP
-* 开始使用LTP
-* 使用ltp_test以及模型
-* 搭建一个私人的LTP Server
-* Web Service使用方法
-* 使用训练套件
-* 实现原理与性能
-* 编程接口
+* [简介](https://github.com/HIT-SCIR/ltp/wiki/%E7%AE%80%E4%BB%8B)
+* [开始使用LTP](https://github.com/HIT-SCIR/ltp/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8LTP)
+* [如何安装LTP](https://github.com/HIT-SCIR/ltp/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85LTP)
+* [使用ltp_test以及模型](https://github.com/HIT-SCIR/ltp/wiki/%E4%BD%BF%E7%94%A8ltp_test%E4%BB%A5%E5%8F%8A%E6%A8%A1%E5%9E%8B)
+* [搭建一个私人的LTP Server](https://github.com/HIT-SCIR/ltp/wiki/%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%A7%81%E4%BA%BA%E7%9A%84LTP-Server)
+* [Web Service使用方法](https://github.com/HIT-SCIR/ltp/wiki/Web-Service使用方法)
+* [实现原理与性能](https://github.com/HIT-SCIR/ltp/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86%E4%B8%8E%E6%80%A7%E8%83%BD)
+* [编程接口](https://github.com/HIT-SCIR/ltp/wiki/%E7%BC%96%E7%A8%8B%E6%8E%A5%E5%8F%A3)
+* [使用训练套件](https://github.com/HIT-SCIR/ltp/wiki/使用训练套件)
