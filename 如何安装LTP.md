@@ -54,7 +54,7 @@ Linux、Mac OSX和Cygwin的用户，可以直接在项目根目录下使用命�
 | ltp_test | LTP调用程序 |
 | ltp_server* | LTP Server程序 |
 
-在lib文件夹下生成以下一些静态链接库
+在lib文件夹下生成以下一些静态链接库(**)
 
 | 程序名 | 说明 |
 | ------ | ---- |
@@ -72,8 +72,7 @@ Linux、Mac OSX和Cygwin的用户，可以直接在项目根目录下使用命�
 | otcws | 分词的训练和测试套件 |
 | otpos | 词性标注的训练和测试套件 |
 | lgdpj | 依存句法分析训练和测试套件 |
-| maxent* | 最大熵工具包，用于训练命名实体识别和语义角色标注模型 |
-| SRLExtract* | 语义角色标注训练程序 |
-| SRLGetInstance* | |
+| lgsrl | 语义角色标注训练和测试套件 |
 
 (注*：在window版本中ltp_server、Maxent、SRLExtract、SRLGetInstance并不被编译。)
+(注**：window下产生的静态库的后缀是.lib，linux下产生的静态库的后缀是.a)
