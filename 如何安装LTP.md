@@ -74,5 +74,5 @@ Linux、Mac OSX和Cygwin的用户，可以直接在项目根目录下使用命�
 | lgdpj | 依存句法分析训练和测试套件 |
 | lgsrl | 语义角色标注训练和测试套件 |
 
-(注*：在window版本中ltp_server、Maxent、SRLExtract、SRLGetInstance并不被编译。)
-(注**：window下产生的静态库的后缀是.lib，linux下产生的静态库的后缀是.a)
+* (注*：在window版本中ltp_server、Maxent、SRLExtract、SRLGetInstance并不被编译。)
+* (注**：window下产生的静态库的后缀是.lib，linux下产生的静态库的后缀是.a)
