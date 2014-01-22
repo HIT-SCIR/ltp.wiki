@@ -90,6 +90,7 @@ response = urllib2.urlopen(request, params)
 content = response.read().strip()
 print content
 ```
+### 错误返回
 
 如果请求有不符合格式要求，LTP Server会返回400错误。下面的表格显示了LTP Server返回的错误类型以及原因呢。
 
