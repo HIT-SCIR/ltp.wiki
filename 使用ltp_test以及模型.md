@@ -12,9 +12,9 @@ ltp提供一整套算法逻辑以及模型，其中的模型包括：
 
 ltp_test是一个整合ltp中各模块的命令行工具。他完成加载模型，依照指定方法执行分析的功能。ltp_test加载的模型通过配置文件指定。配置文件的样例如下：
 
-    segmentor-model = new_ltp_data/cws.model
-	postagger-model = new_ltp_data/pos.model
-	parser-model = new_ltp_data/parser.model
+	segmentor-model = ltp_data/cws.model
+	postagger-model = ltp_data/pos.model
+	parser-model = ltp_data/parser.model
 	ner-model = ltp_data/ner.model
 	srl-data = ltp_data/srl_data
 
@@ -31,3 +31,13 @@ ltp_test的使用方法如下：
 	./bin/ltp_test [配置文件] [分析目标] [待分析文件]
 
 分析结果以xml格式显示在stdout中。关于xml如何表示分析结果，请参考理解Web Service Client结果一节。
+
+## Window动态链接库
+
+在Window下首次运行LTP会提示找不到动态链接库，这时请将编译产生的lib/*.dll拷贝到bin/Release/下，即可正常运行。
+
+## 编码以及显示
+
+自3.0.0及以后版本，LTP的所有模型文件均使用UTF8编码训练，故请确保待分析文本的编码为UTF8格式。
+
+由于Windows终端采用gbk编码显示，运行ltp_test后会在终端输出乱码。您可以将标准输出重定向到文件，以UTF8方式查看文件，就可以解决乱码的问题。
