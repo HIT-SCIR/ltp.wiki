@@ -2,7 +2,7 @@
 * [开始使用LTP](https://github.com/HIT-SCIR/ltp/wiki/开始使用LTP)
 * [使用ltp_test以及模型](https://github.com/HIT-SCIR/ltp/wiki/使用ltp_test以及模型)
 * [编程接口](https://github.com/HIT-SCIR/ltp/wiki/编程接口)
-* [LTP Server](https://github.com/HIT-SCIR/ltp/wiki/LTP-Server)
+* [使用ltp_server](https://github.com/HIT-SCIR/ltp/wiki/使用ltp_server)
 * [实现原理与性能](https://github.com/HIT-SCIR/ltp/wiki/实现原理与性能)
 * [使用训练套件](https://github.com/HIT-SCIR/ltp/wiki/使用训练套件)
 * [发表论文](https://github.com/HIT-SCIR/ltp/wiki/发表论文)
