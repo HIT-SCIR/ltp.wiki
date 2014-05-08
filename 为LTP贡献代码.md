@@ -47,6 +47,21 @@ int num_recall_words;
 ```
 不推荐使用匈牙利命名风格中的，`m_MemberFunction`。
 
+### 7. 注释
+#### 7.2 函数相关的注释
+
+对于函数，推荐使用如下风格的注释
+```
+/**
+ * <a long description to your function>
+ *
+ *  @param[<in, out or in/out>]  <arg-name>  <type-name>  <argument description>
+ *  ...
+ *  @return <type-name> <return value description>
+ */
+```
+这种注释被doxygen理解，可以便捷地产生文档。效果参考：http://oneplus.github.io/ltp-doxygen/
+
 ### 8. 格式
 #### 8.1 行长度
 
