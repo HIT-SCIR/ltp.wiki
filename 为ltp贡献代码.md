@@ -109,3 +109,7 @@ valgrind --tool=memcheck --leak-check=full ./bin/ltp_test conf/ltp.cnf srl test_
 ```
 python request_ltp.py
 ```
+
+### 4. 单元测试
+
+### 5. 速度测试
