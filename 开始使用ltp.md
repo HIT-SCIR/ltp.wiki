@@ -25,6 +25,19 @@ LTP提供了一系列中文自然语言处理工具，用户可以使用这些�
 * [百度云](http://pan.baidu.com/share/link?shareid=1988562907&uk=2738088569)
 * 当前模型版本3.1.2
 
+### 跨平台编译状态
+
+现在，ltp已经在如下系统和编译器环境下进行了测试。我们也欢迎用户反馈其他系统环境下的编译结果。
+
+| 操作系统 | 编译器 | 版本 | ltp_test | 训练套件 | ltp_server | 单元测试 |
+| ------ | ---- | ---- | ---- | ---- | ---- | ---- |
+| Linux | gnu-c++ | 4.2 - 4.8 |支持 | 支持 |支持 | 支持 |
+| Mac os | clang-c++ | 3.2 | 支持 | 支持 | 支持 | 支持 |
+| Windows | cygwin-g++ | 4.8 | 支持 | 支持 | 支持 | 支持 |
+| Windows | mingw-g++ | 4.7 | 支持 | 支持 |  |  |
+| Windows | MSVC | 16.0 | 支持 | 支持 | | |
+
+
 ### 安装CMake
 
 LTP使用编译工具CMake构建项目。在安装LTP之前，你需要首先安装CMake。CMake的网站在[这里](http://www.cmake.org)。如果你是Windows用户，请下载CMake的二进制安装包；如果你是Linux，Mac OS或Cygwin的用户，可以通过编译源码的方式安装CMake，当然，你也可以使用Linux的软件源来安装。
