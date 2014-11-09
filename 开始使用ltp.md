@@ -45,17 +45,18 @@ LTP使用编译工具CMake构建项目。在安装LTP之前，你需要首先安
 
 构建后得到ALL_BUILD、RUN_TESTS、ZERO_CHECK三个VC Project。使用VS打开ALL_BUILD项目，选择Release(*)方式构建项目。
 
-(注*：boost::multi_array与VS2010不兼容的bug已经在3.1.0中得到修复，3.1.x及以上版本已经可以使用Debug方式构建，但出于效率考虑，仍旧建议使用Release方式构建。)
+* (*注：boost::multi_array与VS2010不兼容的bug已经在3.1.0中得到修复，3.1.x及以上版本已经可以使用Debug方式构建，但出于效率考虑，仍旧建议使用Release方式构建。)
 
 ### Linux，Mac OSX和Cygwin编译
 
-Linux、Mac OSX(*)和Cygwin的用户，可以直接在项目根目录下使用命令
+Linux、Mac OSX(*)和Cygwin(**)的用户，可以直接在项目根目录下使用命令
 
 
 	./configure
 	make
 
-(注：Mac OSX如果要编译example下的示例程序，请加入-std=c++11 -stdlib=libstdc++ -Wno-error=c++11-narrowing选项)
+* (*注：Mac OSX如果要编译example下的示例程序，请加入-std=c++11 -stdlib=libstdc++ -Wno-error=c++11-narrowing选项)
+* (**注：使用Cygwin编译时，建议使用cygwin适用的cmake，即使用`apt-cyg install cmake`)
 
 进行编译。
 
