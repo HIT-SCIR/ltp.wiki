@@ -1,5 +1,6 @@
 * [简介](https://github.com/HIT-SCIR/ltp/wiki/简介)
 * [开始使用LTP](https://github.com/HIT-SCIR/ltp/wiki/开始使用LTP)
+* [分词使用文档](https://github.com/HIT-SCIR/ltp/wiki/分词使用文档)
 * [使用ltp_test以及模型](https://github.com/HIT-SCIR/ltp/wiki/使用ltp_test以及模型)
 * [编程接口](https://github.com/HIT-SCIR/ltp/wiki/编程接口)
 * [使用其他语言调用ltp](https://github.com/HIT-SCIR/ltp/wiki/使用其他语言调用ltp)
