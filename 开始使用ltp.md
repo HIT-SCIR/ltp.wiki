@@ -20,10 +20,9 @@ LTP提供了一系列中文自然语言处理工具，用户可以使用这些�
 
 * Github项目托管：[https://github.com/HIT-SCIR/ltp/releases](https://github.com/HIT-SCIR/ltp/releases)
 
-同时，你可以从以下一些地方获得LTP的模型。
+同时，你可以从以下链接获得LTP的模型。
 
-* [百度云](http://pan.baidu.com/share/link?shareid=1988562907&uk=2738088569)
-* 当前模型版本3.1.2
+* [百度云](http://pan.baidu.com/share/link?shareid=1988562907&uk=2738088569)（当前模型版本3.2.0）
 
 ### 跨平台编译状态
 
