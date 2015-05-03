@@ -116,4 +116,4 @@ python request_ltp.py
 
 ### 6. 使用boost
 
-当前版本的LTP使用boost.regex，boost.program_options，boost.algorithm.string，boost.log四个库。
+当前版本的LTP使用`boost.regex`，`boost.program_options`，`boost.algorithm.string`四个库。
