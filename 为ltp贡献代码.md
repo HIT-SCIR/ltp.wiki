@@ -113,3 +113,7 @@ python request_ltp.py
 ### 4. 单元测试
 
 ### 5. 速度测试
+
+### 6. 使用boost
+
+当前版本的LTP使用boost.regex，boost.program_options，boost.algorithm.string，boost.log四个库。
