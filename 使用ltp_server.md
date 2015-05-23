@@ -1,18 +1,65 @@
 ## 重要注意
 
-本文档中提到的LTP Server与语言云服务不同。语言云建立在LTP Server之上，并封装了一层REST API接口。语言云API(ltp-cloud-api)的请求方式与LTP Server不同。
+1. 本文档中提到的LTP Server与语言云服务不同。语言云建立在LTP Server之上，并封装了一层REST API接口。语言云API(ltp-cloud-api)的请求方式与LTP Server不同。
+2. 由于兼容问题，当前版本下，MSVC与mingw用户仍不能使用LTP server。
 
 ## 搭建LTP Server
 
-LTP Server在轻量级服务器程序mongoose基础上开发。在编译LTP源码之后，运行ltp_server就可以启动LTP Server。LTP Server启动后，将会监听12345（*）端口的HTTP请求。
+LTP Server在轻量级服务器程序mongoose基础上开发。在编译LTP源码之后，运行`./bin/ltp_server`就可以启动LTP Server。
 
-（*注：如需指定监听其他端口，请在src/server/ltp_server.cpp中将宏`LISTENING_PORT "12345"`设置为其他整数即可。）
+```
+ltp_server in LTP 3.3.0 - (C) 2012-2015 HIT-SCIR
+The HTTP server frontend for Language Technology Platform.
+
+usage: ./ltp_server <options>
+
+options:
+  --port arg              The port number [default=12345].
+  --threads arg           The number of threads [default=1].
+  --last-stage arg        The last stage of analysis. This option can be used 
+                          when the user onlywants to perform early stage 
+                          analysis, like only segment without postagging.value 
+                          includes:
+                          - ws: Chinese word segmentation
+                          - pos: Part of speech tagging
+                          - ne: Named entity recognization
+                          - dp: Dependency parsing
+                          - srl: Semantic role labeling (equals to all)
+                          - all: The whole pipeline [default]
+  --segmentor-model arg   The path to the segment model 
+                          [default=ltp_data/cws.model].
+  --segmentor-lexicon arg The path to the external lexicon in segmentor 
+                          [optional].
+  --postagger-model arg   The path to the postag model 
+                          [default=ltp_data/pos.model].
+  --postagger-lexicon arg The path to the external lexicon in postagger 
+                          [optional].
+  --ner-model arg         The path to the NER model [default=ltp_data/ner.model
+                          ].
+  --parser-model arg      The path to the parser model 
+                          [default=ltp_data/parser.model].
+  --srl-data arg          The path to the SRL model directory 
+                          [default=ltp_data/srl_data/].
+  --log-level arg         The log level:
+                          - 0: TRACE level
+                          - 1: DEBUG level
+                          - 2: INFO level [default]
+                          
+  -h [ --help ]           Show help information
+```
+
+其中较为重要的参数包括：
+- `port`：指定LTP server监听的端口
+- `threads`：指定LTP server运行的线程数，线程数影响并发的处理能力
+- `log-level`：指定日志级别，TRACE级别最低，显示日志信息最详细。INFO级别最高，显示日志最粗略。WARN与ERROR级日志默认显示。
+
+其余参数用以指定模型路径，具体含义与`ltp_test`相同。
 
 ## 请求LTP Server
 
 ### 原理
 
-在ltp web service中，client与server之间采用http协议通信。client以post方式提交的数据到server，server将数据以xml的方式返回给client。
+在LTP Server中，client与server之间采用http协议通信。client以post方式提交的数据到server，server将数据以xml的方式返回给client。
 
 client提交的post请求主要有以下几个字段。
 
@@ -29,7 +76,7 @@ LTP 数据表示标准称为LTML。下图是LTML的一个简单例子：
 
 	<?xml version="1.0" encoding="utf-8" ?>
 	<xml4nlp>
-	    <note sent="y" word="y" pos="y" ne="y" parser="y" wsd="y" srl="y" />
+	    <note sent="y" word="y" pos="y" ne="y" parser="y" srl="y" />
 	    <doc>
 	        <para id="0">
 	            <sent id="0" cont="我们都是中国人">
@@ -97,3 +144,29 @@ print content
 |400 | EMPTY SENTENCE | 输入句子为空 |
 |400 | ENCODING NOT IN UTF8 | 输入句子非UTF8编码 |
 |400 | BAD XML FORMAT | 输入句子不符合LTML格式 |
+
+### 当前版本服务性能
+
+版本：3.3.0
+
+测试使用Xeon(R) CPU E5-2620 0 @ 2.00GHz，4线程，请求时间：3分钟，测试脚本使用pylot 1.26。
+
+#### Number of agents = 10
+
+|Last Stage | Response Time (secs) | Throughput (req/sec) |
+|-----------|---------------------:|---------------------:|
+|ws         | 0.010                | 643.308              |
+|pos        |                      |                      |
+|dp         |                      |                      |
+|ne         |                      |                      |
+|srl        |                      |                      |
+
+#### Number of agents = 100
+
+|Last Stage | Response Time (secs) | Throughput (req/sec) |
+|-----------|---------------------:|---------------------:|
+|ws         | 0.200                | 30.878               |
+|pos        |                      |                      |
+|dp         |                      |                      |
+|ne         |                      |                      |
+|srl        |                      |                      |
