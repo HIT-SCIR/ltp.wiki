@@ -94,13 +94,13 @@ LTP 数据表示标准称为LTML。下图是LTML的一个简单例子：
 	</xml4nlp>
 LTML 标准要求如下：结点标签分别为 xml4nlp, note, doc, para, sent, word, arg 共七种结点标签：
 
-1. xml4nlp 为根结点，无任何属性值；
-2. note 为标记结点，具有的属性分别为：sent, word, pos, ne, parser, srl；分别代表分句，分词，词性标注，命名实体识别，依存句法分析，词义消歧，语义角色标注；值为”n”，表明未做，值为”y”则表示完成，如pos=”y”，表示已经完成了词性标注；
-3. doc 为篇章结点，以段落为单位包含文本内容；无任何属性值；
-4. para 为段落结点，需含id 属性，其值从0 开始；
-5. sent 为句子结点，需含属性为id，cont；id 为段落中句子序号，其值从0 开始；cont 为句子内容；
-6. word 为分词结点，需含属性为id, cont；id 为句子中的词的序号，其值从0 开始，cont为分词内容；可选属性为 pos, ne, parent, relate；pos 的内容为词性标注内容；ne 为命名实体内容；parent 与relate 成对出现，parent 为依存句法分析的父亲结点id 号，relate 为相对应的关系；
-7. arg 为语义角色信息结点，任何一个谓词都会带有若干个该结点；其属性为id, type, beg，end；id 为序号，从0 开始；type 代表角色名称；beg 为开始的词序号，end 为结束的序号；
+1. `xml4nlp` 为根结点，无任何属性值；
+2. `note` 为标记结点，具有的属性分别为：sent, word, pos, ne, parser, srl；分别代表分句，分词，词性标注，命名实体识别，依存句法分析，词义消歧，语义角色标注；值为”n”，表明未做，值为”y”则表示完成，如pos=”y”，表示已经完成了词性标注；
+3. `doc` 为篇章结点，以段落为单位包含文本内容；无任何属性值；
+4. `para` 为段落结点，需含id 属性，其值从0 开始；
+5. `sent` 为句子结点，需含属性为id，cont；id 为段落中句子序号，其值从0 开始；cont 为句子内容；
+6. `word` 为分词结点，需含属性为id, cont；id 为句子中的词的序号，其值从0 开始，cont为分词内容；可选属性为 pos, ne, parent, relate；pos 的内容为词性标注内容；ne 为命名实体内容；parent 与relate 成对出现，parent 为依存句法分析的父亲结点id 号，relate 为相对应的关系；
+7. `arg` 为语义角色信息结点，任何一个谓词都会带有若干个该结点；其属性为id, type, beg，end；id 为序号，从0 开始；type 代表角色名称；beg 为开始的词序号，end 为结束的序号；
 
 各结点及属性的逻辑关系说明如下：
 
@@ -156,10 +156,10 @@ print content
 |Last Stage | Response Time (secs) | Throughput (req/sec) |
 |-----------|---------------------:|---------------------:|
 |ws         | 0.010                | 643.308              |
-|pos        |                      |                      |
-|dp         |                      |                      |
-|ne         |                      |                      |
-|srl        |                      |                      |
+|pos        | 0.012                | 743.809              |
+|dp         | 0.016                | 574.785              |
+|ne         | 0.014                | 673.661              |
+|srl/all    | 0.036                | 266.094              |
 
 #### Number of agents = 100
 
@@ -169,4 +169,4 @@ print content
 |pos        |                      |                      |
 |dp         |                      |                      |
 |ne         |                      |                      |
-|srl        |                      |                      |
+|srl/all    |                      |                      |
