@@ -22,7 +22,7 @@ LTP提供了一系列中文自然语言处理工具，用户可以使用这些�
 
 同时，你可以从以下链接获得LTP的模型。
 
-* [百度云](http://pan.baidu.com/share/link?shareid=1988562907&uk=2738088569)（当前模型版本3.2.0）
+* [百度云](http://pan.baidu.com/share/link?shareid=1988562907&uk=2738088569)（当前模型版本3.3.0）
 
 ### 跨平台编译状态
 
@@ -34,7 +34,7 @@ LTP提供了一系列中文自然语言处理工具，用户可以使用这些�
 | Mac os | clang-c++ | 3.2 | 支持 | 支持 | 支持 | 支持 |
 | Windows | cygwin-g++ | 4.8 | 支持 | 支持 | 支持 | 支持 |
 | Windows | mingw-g++ | 4.7 | 支持 | 支持 |  |  |
-| Windows | MSVC | 16.0 | 支持 | 支持 | | |
+| Windows | MSVC | 16.0/18.0 | 支持 | 支持 | | |
 
 
 ### 安装CMake
@@ -78,29 +78,29 @@ Linux、Mac OSX(*)和Cygwin(**)的用户，可以直接在项目根目录下使�
 
 | 程序名 | 说明 |
 | ------ | ---- |
-| ltp_test | LTP调用程序 |
-| ltp_server* | LTP Server程序 |
+| ./bin/ltp_test | LTP调用程序 |
+| ./ltp_server* | LTP Server程序 |
 
 在lib文件夹下生成以下一些静态链接库(**)
 
 | 程序名 | 说明 |
 | ------ | ---- |
-| splitsnt.lib | 分句lib库 |
-| segmentor.lib | 分词lib库 |
-| postagger.lib | 词性标注lib库 |
-| parser.lib | 依存句法分析lib库 |
-| ner.lib | 命名实体识别lib库 |
-| srl.lib | 语义角色标注lib库 |
+| ./lib/splitsnt.lib | 分句lib库 |
+| ./lib/segmentor.lib | 分词lib库 |
+| ./lib/postagger.lib | 词性标注lib库 |
+| ./lib/parser.lib | 依存句法分析lib库 |
+| ./lib/ner.lib | 命名实体识别lib库 |
+| ./lib/srl.lib | 语义角色标注lib库 |
 
 同时，在tools/train文件夹下会产生如下一些二进制程序：
 
 | 程序名 | 说明 |
 | ------ | ---- |
-| otcws | 分词的训练和测试套件 |
-| otpos | 词性标注的训练和测试套件 |
-| otner | 命名实体识别的训练和测试套件 |
-| lgdpj | 依存句法分析训练和测试套件 |
-| lgsrl | 语义角色标注训练和测试套件 |
+| ./tools/train/otcws | 分词的训练和测试套件 |
+| ./tools/train/otpos | 词性标注的训练和测试套件 |
+| ./tools/train/otner | 命名实体识别的训练和测试套件 |
+| ./tools/train/nndepparser | 依存句法分析训练和测试套件 |
+| ./tools/train/lgsrl | 语义角色标注训练和测试套件 |
 
 * (注*：在window版本中ltp_server、Maxent、SRLExtract、SRLGetInstance并不被编译。)
 * (注**：window下产生的静态库的后缀是.lib，linux下产生的静态库的后缀是.a)
